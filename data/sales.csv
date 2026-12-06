@@ -1,0 +1,9 @@
+transaction_id,date,product_category,revenue,units_sold,customer_region
+TXN-1001,2026-08-01,Electronics,1200.50,2,North America
+TXN-1002,2026-08-01,Apparel,45.00,1,Europe
+TXN-1003,2026-08-02,Electronics,850.00,1,Asia
+TXN-1004,2026-08-02,Home Goods,120.00,4,North America
+TXN-1005,2026-08-03,Apparel,95.00,2,Europe
+TXN-1006,2026-08-03,Electronics,3400.00,5,North America
+TXN-1007,2026-08-04,Home Goods,65.00,1,Asia
+TXN-1008,2026-08-04,Apparel,210.00,3,North America
